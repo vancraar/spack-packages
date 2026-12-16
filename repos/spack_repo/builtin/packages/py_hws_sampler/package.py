@@ -20,9 +20,9 @@ class PyHwsSampler(PythonPackage):
     git = "https://github.com/SC-SGS/hardware_sampling.git"
 
     # TODO: GitHub-Handle(s) der Maintainer eintragen
-    maintainers("TODO-github-handle")
+    maintainers("vancraar", "TimThuering")
 
-    license("MIT", checked_by="TODO-github-handle")
+    license("MIT", checked_by="vancraar")
 
     version("main", branch="main")
     # TODO: 1.3.0 (CLI `hws`) nach PyPI-Release ergaenzen: spack checksum py-hws-sampler 1.3.0

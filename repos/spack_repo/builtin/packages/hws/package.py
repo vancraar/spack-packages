@@ -24,9 +24,9 @@ class Hws(CMakePackage):
     git = "https://github.com/SC-SGS/hardware_sampling.git"
 
     # TODO: GitHub-Handle(s) der Maintainer eintragen (muessen echte GitHub-Konten sein)
-    maintainers("TODO-github-handle")
+    maintainers("vancraar", "TimThuering")
 
-    license("MIT", checked_by="TODO-github-handle")
+    license("MIT", checked_by="vancraar")
 
     version("main", branch="main")
     version("develop", branch="develop")
