@@ -51,6 +51,9 @@ class PyHwsSampler(PythonPackage):
     depends_on("python@3.8:", type=("build", "link", "run"))
     depends_on("cmake@3.22:", type="build")
     depends_on("ninja", type="build")
+    # The bindings link with -flto=auto; gcc's lto-wrapper then runs the *system* make, which
+    # cannot parse Spack's fifo jobserver before make 4.4 ("invalid --jobserver-auth string").
+    depends_on("gmake@4.4:", type="build")
     depends_on("py-scikit-build-core", type="build")
     depends_on("py-pybind11@2.13.1:", type=("build", "link"))
     depends_on("fmt@11.0.2:11")
